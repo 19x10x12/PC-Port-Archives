@@ -11,12 +11,16 @@ An archive dedicated to preserving files, source code, and builds from community
    ```
 3. Check the individual folders for any port-specific setup instructions (such as providing your own legally dumped ROM/ISO files).
 
+## ℹ️ Info
+* The URL's in the 'main' folder do have "-" instead of "/". Its simply because a file won't let you (re)name it with "/, :. ;, etc"
+* Some of the URL's are deleted. then go to the creater profile of that deleted repo. If it doesn't show anything. There account got probably Deleted.
+* I have to upload the folders as a .ZIP file. if i be uploading the 'open-'folder it has 2 patches, 1. Its over a 100MB, 2. The .gitignore gives errors with uploading it.
+ 
 ## ⚠️ Disclaimer
 
 * This repository is strictly for **archival and educational preservation purposes**.
 * No copyrighted retail assets, ROMs, or proprietary game data are hosted here unless explicitly permitted by the original creators. Users are responsible for providing their own legally obtained game files where required.
 * All credit for the original decompilations, reverse-engineering work, and ports goes to their respective developers.
-* I have to upload the folders as a .ZIP file. if i be uploading the 'open-'folder it has 2 patches, 1. Its over a 100MB, 2. The .gitignore gives errors with uploading it.
 
 ## 💬 Issues & Contact
 
