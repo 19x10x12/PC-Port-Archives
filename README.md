@@ -26,7 +26,7 @@ An archive dedicated to preserving files, source code, and builds from community
 
 Have a missing file to contribute, a broken link, or a takedown/removal request? 
 
-* **Discord:** `19x10x12` (Send a DM or Add me)
+* **Discord:** `19x10x12` or `.yows.` (Send a DM or Add me)
 * Discord Server will be made soon!
 ### ⭐ Top contributors:
 
