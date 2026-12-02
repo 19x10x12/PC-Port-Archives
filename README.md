@@ -16,9 +16,10 @@ An archive dedicated to preserving files, source code, and builds from community
 * This repository is strictly for **archival and educational preservation purposes**.
 * No copyrighted retail assets, ROMs, or proprietary game data are hosted here unless explicitly permitted by the original creators. Users are responsible for providing their own legally obtained game files where required.
 * All credit for the original decompilations, reverse-engineering work, and ports goes to their respective developers.
+* I have to upload the folders as a .ZIP file. if i be uploading the 'open-'folder it has 2 patches, 1. Its over a 100MB, 2. The .gitignore gives errors with uploading it.
 
 ## 💬 Issues & Contact
 
 Have a missing file to contribute, a broken link, or a takedown/removal request? 
 
-* **Discord:** `19x10x12` (Send a DM)
+* **Discord:** `19x10x12` (Send a DM or Add me)
