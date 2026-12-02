@@ -28,3 +28,10 @@ Have a missing file to contribute, a broken link, or a takedown/removal request?
 
 * **Discord:** `19x10x12` (Send a DM or Add me)
 * Discord Server will be made soon!
+### Top contributors:
+
+<a href="https://github.com/19x10x12/pc-port-archive/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=19x10x12/pc-port-archive" alt="contrib.rocks image" />
+</a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
