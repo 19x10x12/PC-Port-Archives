@@ -4,7 +4,7 @@ An archive dedicated to preserving files, source code, and builds from community
 
 ## 🚀 General Usage
 
-1. Browse the repository folders or check the **[Releases](https://github.com)** tab for compiled builds.
+1. Browse the repository folders or check the **[Releases](https://github.com/19x10x12/pc-port-archive/release)** tab for compiled builds.
 2. Download the desired archive or clone the repository:
    ```bash
    git clone https://github.com/19x10x12/pc-port-archive
