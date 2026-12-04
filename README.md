@@ -35,5 +35,3 @@ Have a missing file to contribute, a broken link, or a takedown/removal request?
 <a href="https://github.com/19x10x12/pc-port-archive/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=19x10x12/pc-port-archive" alt="contrib.rocks image" />
 </a>
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
