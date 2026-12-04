@@ -26,8 +26,8 @@ An archive dedicated to preserving files, source code, and builds from community
 
 Have a missing file to contribute, a broken link, or a takedown/removal request? 
 
-* **Discord:** `19x10x12` or `.yows.` (Send a DM or Add me)
-* Discord server: `https://discord.gg/fuySfYFPk` or DM / Add `19x10x12` or `.yows.`. A public invite link will be available if the Discord hits 1000 members.
+* **Discord:** Join the Discord link below and DM / "@" a mod to help you out.
+* Discord server: `[https://discord.gg/fuySfYFPk](https://discord.gg/PZTAtbe49R)` or DM / Add `19x10x12` or `.yows.`. A tag will be made if the Discord hits 100 members.
 ### ⭐ Top contributors:
 
 <a href="https://github.com/19x10x12/pc-port-archive/graphs/contributors">
