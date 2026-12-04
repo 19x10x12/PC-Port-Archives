@@ -1,4 +1,4 @@
-# pc-port-archive
+# PC-Port-Archives
 
 An archive dedicated to preserving files, source code, and builds from community-made PC ports that have been taken down or are no longer publicly available.
 
