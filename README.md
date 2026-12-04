@@ -7,7 +7,7 @@ An archive dedicated to preserving files, source code, and builds from community
 1. Browse the repository folders or check the **[Releases](https://github.com/19x10x12/PC-Port-Archives/releases)** tab for compiled builds.
 2. Download the desired archive or clone the repository:
    ```bash
-   git clone https://github.com/19x10x12/pc-port-archive
+   git clone https://github.com/19x10x12/PC-Port-Archives
    ```
 3. Check the individual folders for any port-specific setup instructions (such as providing your own legally dumped ROM/ISO files).
 
