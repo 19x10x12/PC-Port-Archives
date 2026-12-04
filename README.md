@@ -29,6 +29,7 @@ Have a missing file to contribute, a broken link, or a takedown/removal request?
 * **Discord:** Join the Discord link below and DM / "@" a mod to help you out.
 * Discord server: **[PC Port Archives](https://discord.gg/PZTAtbe49R)** or DM / Add `19x10x12` or `.yows.`.
 * A tag will be made if the Discord hits 100 members.
+
 ### ⭐ Top contributors:
 
 <a href="https://github.com/19x10x12/pc-port-archive/graphs/contributors">
