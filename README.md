@@ -18,11 +18,6 @@ An archive dedicated to preserving files, source code, and builds from community
  
 ## 📊 Archive Compatibility & Platform Overview
 
-![Windows](https://shields.io)
-![Linux](https://shields.io)
-![macOS](https://shields.io)
-![NVIDIA](https://shields.io)
-![AMD](https://shields.io)
 
 ### 🌴 Xbox Series / GTA VI Ports
 
@@ -57,6 +52,7 @@ An archive dedicated to preserving files, source code, and builds from community
 | :--- | :--- | :--- | :--- | :--- |
 | **`SpartanPort`** | *God of War III Remastered* | 🟦 PlayStation 4 | 🪟 Win / 🐧 Linux | Native x86-64 runtime up to 240 FPS, ultrawide & FSR *(see Releases)* |
 | **`Xbox-360-PC-Ports`** | *Sonic '06*, *Sonic Unleashed*, *Spider-Man: Edge of Time* | 🟩 Xbox 360 | 🪟 Win / 🐧 Linux / 🍎 Mac | Static recompilations (`MarathonRecomp`, `UnleashedRecomp`, `EdgeOfTimeRecomp`) |
+
 
 ## ⚠️ Disclaimer
 
