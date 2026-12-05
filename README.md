@@ -44,6 +44,7 @@ An archive dedicated to preserving files, source code, and builds from community
 | **`VIctory-LITE`** | 🪟 Windows | 🟢 NVIDIA / 🔴 AMD (4 GB+) | Lightweight fork tuned for 4 GB VRAM GPUs & 8–16 GB RAM |
 | **`Vlctory`** | 🪟 Windows | 🔴 AMD / 🟢 NVIDIA | Original `Marvisak/VIctory` base repository |
 | **`Vlctory-xmem`** | 🐧 Linux | 🔴 AMD Radeon | Early Linux / RADV memory-patched `VIctory` fork |
+| **`victory-bogdy`** | 🪟 Windows | 🔴 AMD Radeon / 🟢 NVIDIA | Tuned for AMD Ryzen/Radeon hardware with custom Beta launcher |
 | **`XCL`** | 🪟 Windows | 🟢 NVIDIA / 🔴 AMD | Foundational Xbox Series compatibility layer |
 
 ### 🎮 Other Console Native PC Ports
